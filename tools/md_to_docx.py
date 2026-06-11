@@ -78,10 +78,10 @@ def md_to_docx(input_path, output_path):
 
     # Page margins
     for section in doc.sections:
-        section.top_margin    = Inches(0.9)
-        section.bottom_margin = Inches(0.9)
-        section.left_margin   = Inches(1.0)
-        section.right_margin  = Inches(1.0)
+        section.top_margin    = Inches(0.5)
+        section.bottom_margin = Inches(0.5)
+        section.left_margin   = Inches(0.5)
+        section.right_margin  = Inches(0.5)
 
     # Base Normal style
     normal = doc.styles['Normal']

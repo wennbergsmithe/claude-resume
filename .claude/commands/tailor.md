@@ -47,6 +47,7 @@ Extract and note:
 - Maximum two lines per bullet when rendered in a standard resume font. If a bullet runs longer, split it or cut it
 - Quantify outcomes where possible (%, time saved, ticket volume, etc.)
 - No throat-clearing — cut filler phrases like "responsible for" or "helped to"
+- **General achievements rule:** For every included role, at least 2 of the selected bullets must be highlighted general achievements of that role — strong outcomes, metrics, or scope that represent Eli's best work regardless of how closely they match the JD. Not every bullet should be chosen purely because it mirrors the JD's keywords. If a role only has 3 bullets, at least 2 of those 3 must be general achievements; the third may be JD-targeted.
 
 **Formatting rules (apply to entire resume, not just cover letter):**
 - No em dashes anywhere in the document. Use colons or restructure the sentence instead
