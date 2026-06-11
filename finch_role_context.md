@@ -16,7 +16,7 @@ metadata:
 
 **Technical Support Engineer (TSE) / Developer Support**  
 **Company:** Finch (tryfinch.com)  
-**Team:** Developer Support Engineering (DSE)  
+**Team:** Success  
 **Stack:** Node.js/TypeScript, PostgreSQL, Redis, REST APIs, Datadog, Pylon, Linear, Slack, Metabase/SQL  
 
 Finch is a unified API that abstracts over 200+ payroll and HR systems (ADP, Gusto, QuickBooks, Justworks, Paychex, Workday, UKG, etc.). Eli's role is the primary interface between Finch's developer/fintech customers and Finch's internal engineering/product ops teams — handling both real-time debugging and strategic customer escalation.

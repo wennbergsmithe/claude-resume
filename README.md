@@ -10,7 +10,7 @@ Claude Code project for generating tailored resumes and cover letters from a job
 |------|---------|
 | `elijah_overall_career_context.md` | Full career history across all roles — the source of truth for resume structure, metrics, positioning notes, and cover letter style rules |
 | `finch_role_context.md` | Deep-dive context for the Finch role — granular skills inventory, provider knowledge table, and resume-ready accomplishment statements to pull from when targeting relevant JDs |
-| `.claude/commands/resume.md` | The `/resume` skill definition |
+| `.claude/commands/tailor.md` | The `/tailor` skill definition |
 | `output/` | Generated resumes and cover letters (created on first run) |
 
 ---
@@ -20,7 +20,7 @@ Claude Code project for generating tailored resumes and cover letters from a job
 Open this directory in Claude Code, then run:
 
 ```
-/resume <paste full job description here>
+/tailor <paste full job description here>
 ```
 
 The skill will:
