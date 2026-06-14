@@ -2,14 +2,15 @@
 """Convert a markdown resume/cover letter to a clean .docx file."""
 
 import sys
+import os
 import re
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-BODY_FONT   = 'Garamond'
-BODY_SIZE   = Pt(11)
+BODY_FONT   = 'Times New Roman'
+BODY_SIZE   = Pt(11)           # may be overridden per document type
 H1_SIZE     = Pt(20)
 H2_SIZE     = Pt(12)
 H3_SIZE     = Pt(11)
@@ -20,7 +21,7 @@ H3_COLOR    = RGBColor(0x00, 0x00, 0x00)
 
 def set_font(run, size=None, bold=False, italic=False, color=None):
     run.font.name = BODY_FONT
-    run.font.size = size or BODY_SIZE
+    run.font.size = size if size is not None else BODY_SIZE
     run.font.bold = bold
     run.font.italic = italic
     if color:
@@ -74,14 +75,31 @@ def parse_table(lines, start_idx):
 
 
 def md_to_docx(input_path, output_path):
+    global BODY_SIZE
+
+    is_cover = os.path.basename(input_path).startswith('coverletter')
+
+    if is_cover:
+        BODY_SIZE   = Pt(12)
+        margin      = Inches(1.0)
+        para_after  = Pt(10)   # breathing room between body paragraphs
+        blank_space = Pt(8)    # blank lines in body → visible vertical space
+    else:
+        BODY_SIZE   = Pt(11)
+        margin      = Inches(0.5)
+        para_after  = Pt(3)
+        blank_space = None     # resume: skip blank lines
+
+    past_hr = False  # cover letter: tracks whether we've passed the --- divider
+
     doc = Document()
 
     # Page margins
     for section in doc.sections:
-        section.top_margin    = Inches(0.5)
-        section.bottom_margin = Inches(0.5)
-        section.left_margin   = Inches(0.5)
-        section.right_margin  = Inches(0.5)
+        section.top_margin    = margin
+        section.bottom_margin = margin
+        section.left_margin   = margin
+        section.right_margin  = margin
 
     # Base Normal style
     normal = doc.styles['Normal']
@@ -125,6 +143,7 @@ def md_to_docx(input_path, output_path):
         # Horizontal rule
         elif stripped == '---':
             add_horizontal_rule(doc)
+            past_hr = True
             i += 1
 
         # Table
@@ -159,12 +178,21 @@ def md_to_docx(input_path, output_path):
 
         # Blank line
         elif stripped == '':
+            if blank_space is not None and past_hr:
+                # body section: add visible spacer
+                p = doc.add_paragraph()
+                p.paragraph_format.space_before = Pt(0)
+                p.paragraph_format.space_after  = blank_space
+                run = p.add_run('')
+                set_font(run)
+            # header section (before ---) and resume: skip blank lines
             i += 1
 
         # Regular paragraph
         else:
             p = doc.add_paragraph()
-            p.paragraph_format.space_after = Pt(3)
+            # cover letter header block: tight spacing; body: full spacing
+            p.paragraph_format.space_after = para_after if (not is_cover or past_hr) else Pt(1)
             add_inline(p, stripped)
             i += 1
 

@@ -75,20 +75,24 @@ Extract and note:
 Re: [Role Title]
 
 ---
+
+Dear Hiring Team,
 ```
 
-**Structure:** 3 paragraphs, under 400 words total (not counting the header). All three paragraphs are required — do not collapse them or skip the forward-looking close.
-- **Paragraph 1:** What drew Eli to this specific role and company — be specific to the JD, not generic. Name something real about the company, the problem space, or a unique vantage point Eli has on the company (e.g. having debugged their product from an integration layer). Do not make this purely technical — show genuine interest in what the company is building or the problem it solves, not just "I've seen your API."
-- **Paragraph 2:** The 2-3 most relevant experiences or accomplishments that directly address what the role requires. Pull specific numbers and outcomes. Do not just restate resume bullets — synthesize. Keep this to one focused paragraph; if it exceeds 120 words, split it or trim. Do not open this paragraph with "My day-to-day at X is what this role describes" or similar meta-framing — just show the evidence directly.
-- **Paragraph 3:** Forward-looking close — what Eli would bring to this specific team and why this role fits the direction he is heading. Must be present. Do not replace it with a generic "thank you for your time."
+**Structure:** 3 paragraphs, under 350 words total (not counting the header). All three paragraphs are required.
+
+- **Paragraph 1:** Open with who Eli is and why he is a strong match for this specific role. One sentence may acknowledge the company or domain to establish context, but do not write a paragraph about the company's mission — pivot immediately to the fit. The reader should finish this paragraph thinking "this person understands what we need," not "this person is a fan of ours." Do not open with hollow phrases like "I am excited to apply" or "I am writing to express my interest."
+- **Paragraph 2:** The 2-3 most relevant experiences or accomplishments that directly address what the role requires. Pull specific numbers and outcomes. Synthesize — do not just restate resume bullets. One focused paragraph; trim if it exceeds 110 words. Do not open with meta-framing like "My day-to-day at X is what this role describes" — just show the evidence.
+- **Paragraph 3:** Forward-looking close — one short paragraph on what Eli would bring to this team and why this role is the right next move for him. Confident and specific. Not a generic thank-you.
 
 **Style rules:**
 - No em dashes anywhere, even if they appear in the context files. Use colons, semicolons, or restructure
 - No double spaces
+- The whole letter should read as a direct, confident case for fit — not enthusiasm for the company. Hiring managers can tell the difference between someone who researched them and someone who is genuinely the right candidate. Be the latter.
 - Honest and direct tone — address gaps head-on when relevant, but do not apologize preemptively
-- Do not use hollow openers like "I am excited to apply" or "I am writing to express my interest"
 - Match Eli's actual voice: direct, technically confident, accountable, no hedging
-- For payroll-focused roles: at least one sentence in the cover letter should acknowledge what it means when payroll is wrong or late — employees don't get paid correctly. This grounds the technical work in its human stakes and signals genuine understanding of the domain
+- Do not use hollow openers like "I am excited to apply" or "I am writing to express my interest"
+- For payroll-focused roles: at least one sentence should acknowledge what it means when payroll is wrong or late — employees don't get paid correctly. This grounds the technical work in its human stakes.
 
 ### 5. Write output files
 
